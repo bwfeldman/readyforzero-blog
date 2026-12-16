@@ -43,3 +43,4 @@ article.bf-mine{border-left:4px solid #3b96dc;padding-left:16px;margin-left:-20p
 .bf-card>a{flex:0 0 120px;display:block}.bf-card img{max-width:none;display:block}
 .header_search_input{color:#fff}
 @media (max-width:600px){.bf-card>a{flex-basis:80px}}
+.author_list .author_image img{width:60px;height:60px;object-fit:cover}
