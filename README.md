@@ -7,3 +7,4 @@ A static restoration of the ReadyForZero Blog (blog.readyforzero.com, 2010–201
 - [Benjamin Feldman's posts](benjamin-feldman/index.html): 269 posts he wrote or published as Content Manager and Writer (2011–2015)
 
 Trackers, ads, and signup forms from the original site were removed. ReadyForZero is no longer operating.
+
