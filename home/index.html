@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReadyForZero (archived homepage, 2015)</title>
+<link rel="shortcut icon" href="../wp-content/themes/ReadyForZero/favicon.ico">
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Open Sans","Trebuchet MS",Arial,sans-serif;color:#001331;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+.bf-note{background:#fdf6e3;border-bottom:1px solid #eadfba;color:#5b5440;font-size:13px;text-align:center;padding:9px 16px;line-height:1.5}
+.bf-note a{color:#2a7bc0;font-weight:600;margin:0 4px}
+.stage{background:#ccebf5;padding-bottom:70px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:24px;color:#fff;letter-spacing:.2px}
+.logo img{width:30px;height:30px;filter:brightness(0) invert(1)}.logo b{font-weight:700}.logo span{font-weight:300}
+.nav a{color:#fff;text-transform:uppercase;font-weight:600;font-size:13px;letter-spacing:.5px;margin-left:30px;text-decoration:none;opacity:.9}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:40px}
+.hero h1{font-size:56px;line-height:1.1;margin:0 0 18px;font-weight:700}
+.hero p{font-size:20px;line-height:1.6;color:#33425a;margin:0 0 28px}
+.btn{display:inline-block;background:#3b96dc;color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.5px;font-size:15px;padding:16px 30px;border-radius:4px;border:0;cursor:not-allowed;opacity:.85}
+.btn-note{display:block;font-size:12px;color:#5d6a74;margin-top:10px}
+.device{background:#fff;border-radius:14px;box-shadow:0 18px 40px rgba(0,19,49,.18);padding:22px}
+.device h4{margin:0 0 4px;font-size:13px;color:#7a8696;text-transform:uppercase;letter-spacing:.6px}
+.device .big{font-size:34px;font-weight:700;margin-bottom:14px}
+.bar{height:12px;background:#e6edf3;border-radius:6px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:#3fb68b;border-radius:6px}
+.row{display:flex;justify-content:space-between;font-size:14px;color:#33425a}
+.press{display:flex;gap:36px;justify-content:center;flex-wrap:wrap;padding:26px 0 0;color:#5d7386;font-weight:700;font-size:18px;opacity:.75}
+section.f{padding:90px 0}section.f .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+section.f.r .art{order:2}
+section.f h2{font-size:38px;margin:0 0 14px;line-height:1.15}
+section.f .lead{font-size:19px;line-height:1.55;margin:0 0 18px;padding-bottom:18px;border-bottom:3px solid #3b96dc}
+section.f p{font-size:15px;line-height:1.75}
+section.f a.more{font-weight:600;text-decoration:none;color:#3b96dc}
+.light{background:#f7f8fa}.navy{background:#33425a;color:#fff}.sky{background:#ccebf5}.blue{background:#1b6ea0;color:#fff}
+.navy .lead,.blue .lead{border-color:#7cc6ec}.navy a.more,.blue a.more{color:#9fd8f5}
+.art{background:rgba(255,255,255,.9);color:#001331;border-radius:10px;padding:26px;box-shadow:0 10px 30px rgba(0,19,49,.12);min-height:220px}
+.art .chart{display:flex;align-items:flex-end;gap:10px;height:150px;border-bottom:2px solid #e6edf3}
+.art .chart i{flex:1;background:#3b96dc;border-radius:4px 4px 0 0}
+.art .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.art .cal i{height:26px;border-radius:4px;background:#eef3f7}.art .cal i.p{background:#3fb68b}
+.gauge{width:200px;height:100px;margin:10px auto 0;border-radius:200px 200px 0 0;background:conic-gradient(from 270deg at 50% 100%,#e2574c 0 45deg,#f2b33d 45deg 90deg,#3fb68b 90deg 180deg,transparent 180deg);position:relative}
+.gauge:after{content:"";position:absolute;left:30px;right:30px;bottom:0;top:30px;background:#fff;border-radius:140px 140px 0 0}
+.gnum{text-align:center;font-size:30px;font-weight:700;margin-top:-34px;position:relative}
+.rates .row{padding:10px 0;border-bottom:1px solid #eef3f7}.rates s{color:#e2574c}.rates b{color:#3fb68b}
+.stories{background:#ccebf5;padding:90px 0;text-align:center}.stories h2{font-size:38px;margin:0 0 10px}
+.stories .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;text-align:left}
+.stories .card{background:#fff;border-radius:8px;padding:24px;box-shadow:0 6px 20px rgba(0,19,49,.08)}
+.stories .card b{display:block;font-size:18px;margin-bottom:6px}
+.signup{padding:90px 0;text-align:center}.signup h2{font-size:42px;margin:0}.signup h3{font-weight:300;font-size:24px;margin:8px 0 30px}
+footer{background:#001331;color:#9fb0c3;font-size:13px;padding:30px 0;text-align:center;line-height:1.7}footer a{color:#cfe3f2}
+@media(max-width:760px){.hero,section.f .wrap,.stories .cards{grid-template-columns:1fr}section.f.r .art{order:0}.hero h1{font-size:40px}.nav{display:none}}
+</style></head><body>
+<div class="bf-note">This is an <strong>archived recreation</strong> of the ReadyForZero homepage as it looked in early 2015. The product is no longer available, so sign-up and log-in are turned off.
+<a href="../index.html">Read the ReadyForZero Blog &raquo;</a><a href="https://web.archive.org/web/20150101005049/https://www.readyforzero.com/">See the original capture</a></div>
+
+<div class="stage"><div class="wrap">
+ <div class="top"><a class="logo" href="index.html"><img src="../wp-content/themes/ReadyForZero/images/logo_2015_icon_only.png" alt=""><span><b>Ready</b>For<b>Zero</b></span></a>
+ <nav class="nav"><a href="#plan">How it works</a><a href="../index.html">Blog</a><a href="#" aria-disabled="true">Log in</a></nav></div>
+ <div class="hero"><div>
+  <h1>Ready to be debt-free?</h1>
+  <p>ReadyForZero showed you the fastest route to paying off your debt, and kept you motivated all the way to zero.</p>
+  <span class="btn" aria-disabled="true">Get your free plan</span><span class="btn-note">Sign-up closed: ReadyForZero is no longer operating.</span>
+ </div>
+ <div class="device"><h4>Total debt remaining</h4><div class="big">$8,412</div>
+  <div class="row"><span>Visa Signature</span><span>$2,180</span></div><div class="bar"><i style="width:72%"></i></div>
+  <div class="row"><span>Student loan</span><span>$5,640</span></div><div class="bar"><i style="width:41%"></i></div>
+  <div class="row"><span>Store card</span><span>$592</span></div><div class="bar"><i style="width:88%"></i></div>
+  <div class="row"><span><b>Debt-free date</b></span><span><b>Aug 2016</b></span></div></div>
+ </div>
+ <div class="press"><span>CNNMoney</span><span>Forbes</span><span>TIME</span><span>Lifehacker</span></div>
+</div></div>
+
+<section class="f light" id="plan"><div class="wrap"><div class="art"><div class="chart"><i style="height:95%"></i><i style="height:82%"></i><i style="height:70%"></i><i style="height:57%"></i><i style="height:43%"></i><i style="height:30%"></i><i style="height:16%"></i><i style="height:5%"></i></div></div>
+<div><h2>A Pay Off Plan That Works</h2><p class="lead">Take control of your financial life. By early 2015, ReadyForZero members had paid down more than $200 million in debt.</p>
+<p>You linked your accounts (or simply entered what you owed), and ReadyForZero built a personalized plan that put every extra dollar where it would do the most good.</p>
+<a class="more" href="../category/get-out-of-debt-2/index.html">Read our Get Out of Debt posts &rsaquo;</a></div></div></section>
+
+<section class="f navy r"><div class="wrap"><div class="art"><h4 style="margin:0 0 12px">Progress this year</h4><div class="bar" style="height:18px"><i style="width:64%"></i></div><div class="row"><span>$6,950 paid off</span><span>64%</span></div></div>
+<div><h2>Visualize Your Progress</h2><p class="lead">See where you're headed, online or on the go.</p>
+<p>A simple progress graph replaced confusing statements and loan websites, on the web and in the iPhone and Android apps.</p>
+<a class="more" href="../category/money-saving-tips/index.html">Read our Budgeting posts &rsaquo;</a></div></div></section>
+
+<section class="f sky"><div class="wrap"><div class="art"><h4 style="margin:0 0 12px">Payments scheduled</h4><div class="cal"><i></i><i class="p"></i><i></i><i></i><i></i><i class="p"></i><i></i><i></i><i></i><i></i><i class="p"></i><i></i><i></i><i></i><i class="p"></i><i></i><i></i><i></i><i></i><i class="p"></i><i></i></div></div>
+<div><h2>Automate Your Payments</h2><p class="lead">Less worrying about due dates and late fees, more progress.</p>
+<p>ReadyForZero Plus members could schedule their debt payments automatically, so the plan ran itself.</p>
+<a class="more" href="../category/credit-cards-2/index.html">Read our Credit Card Debt posts &rsaquo;</a></div></div></section>
+
+<section class="f blue r"><div class="wrap"><div class="art"><div class="gauge"></div><div class="gnum">712</div><p style="text-align:center;margin:4px 0 0;color:#5d6a74">+38 points since you started</p></div>
+<div><h2>Track Your Credit Score</h2><p class="lead">Watch your score climb as your debt goes down.</p>
+<p>Members could follow their credit score alongside their payoff progress and see how each payment helped.</p>
+<a class="more" href="../category/credit-scores/index.html">Read about credit scores &rsaquo;</a></div></div></section>
+
+<section class="f light"><div class="wrap"><div class="art rates"><div class="row"><span>Credit card</span><span><s>22.9%</s> &rarr; <b>9.5%</b></span></div><div class="row"><span>Store card</span><span><s>26.0%</s> &rarr; <b>9.5%</b></span></div><div class="row"><span>Personal loan</span><span><s>15.4%</s> &rarr; <b>9.5%</b></span></div></div>
+<div><h2>Get Better Interest Rates</h2><p class="lead">Lower your rates and consolidate your debts.</p>
+<p>ReadyForZero pointed out which debts were worth consolidating and showed personalized options for doing it.</p>
+<a class="more" href="../category/debt-consolidation/index.html">Read our Debt Consolidation posts &rsaquo;</a></div></div></section>
+
+<div class="stories"><div class="wrap"><h2>Real people. Real stories.</h2><p style="font-size:19px;color:#33425a">Members who reached debt freedom shared how they did it on the blog.</p>
+<div class="cards">
+<a class="card" href="../readyforzero-success-profile-nick/index.html" style="text-decoration:none"><b>Nick, Rochester</b>How one New York man beat the odds and paid off his student loans &rsaquo;</a>
+<a class="card" href="../how-joe-paid-off-24000-of-debt/index.html" style="text-decoration:none"><b>Joe</b>How a family man paid off $24,000 of debt &rsaquo;</a>
+<a class="card" href="../how-jennifer-paid-off-37000-of-debt/index.html" style="text-decoration:none"><b>Jennifer</b>How a small business owner paid off $37,000 &rsaquo;</a>
+</div><p style="margin-top:30px"><a class="more" href="../category/success-profiles/index.html" style="color:#1b6ea0;font-weight:600">More success stories &rsaquo;</a></p></div></div>
+
+<div class="signup"><div class="wrap"><h2>Try ReadyForZero.</h2><h3>We think you'd have liked it.</h3><span class="btn" aria-disabled="true">Get started, it's free</span><span class="btn-note">Sign-up closed: ReadyForZero is no longer operating.</span></div></div>
+
+<footer><div class="wrap">ReadyForZero, Los Angeles, CA &middot; Archived recreation of the 2015 homepage, made for the <a href="../index.html">ReadyForZero Blog archive</a>.<br>Not affiliated with any current company. No data is collected on this page.</div></footer>
+</body></html>
